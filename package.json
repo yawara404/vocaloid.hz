@@ -17,7 +17,7 @@
     "@pinia/nuxt": "^0.11.3",
     "better-sqlite3": "^13.0.3",
     "drizzle-orm": "^0.45.3",
-    "markdown-it": "^15.0.2",
+    "markdown-it": "^15.0.3",
     "pinia": "^3.0.3"
   },
   "devDependencies": {
